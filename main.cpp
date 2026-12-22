@@ -7,10 +7,8 @@ extern "C" void amber_marble();
 extern "C" void brisk_ripple();
 
 int main() {
-    compute_hofstadter_conway();
     count_paths_with_obstacles();
     find_sliding_window_minimum();
-    detect_disarium_number();
     count_factorial_prime_power();
     sable_quartz();
     frost_bridge();

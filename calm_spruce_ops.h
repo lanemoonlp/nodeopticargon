@@ -4,10 +4,8 @@
 #include <string>
 #include <vector>
 
-void compute_hofstadter_conway();
 void count_paths_with_obstacles();
 void find_sliding_window_minimum();
-void detect_disarium_number();
 void count_factorial_prime_power();
 
 #endif

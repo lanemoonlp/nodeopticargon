@@ -1,17 +1,5 @@
 #include "calm_spruce_ops.h"
 
-void compute_hofstadter_conway() {
-    const int n = 64;
-    std::vector<int> a(n + 1, 0);
-    a[1] = a[2] = 1;
-    for (int k = 3; k <= n; ++k) {
-        a[static_cast<std::size_t>(k)] = a[static_cast<std::size_t>(a[static_cast<std::size_t>(k - 1)])] + a[static_cast<std::size_t>(k - a[static_cast<std::size_t>(k - 1)])];
-    }
-    int peak = 0;
-    for (int v : a) if (v > peak) peak = v;
-    (void)peak;
-}
-
 void count_paths_with_obstacles() {
     std::vector<std::vector<int>> obstacle = {{0, 0, 0}, {0, 1, 0}, {0, 0, 0}, {0, 0, 1}, {0, 0, 0}};
     std::size_t rows = obstacle.size(), cols = obstacle[0].size();
@@ -37,21 +25,6 @@ void find_sliding_window_minimum() {
         mins += std::to_string(m) + " ";
     }
     (void)mins;
-}
-
-void detect_disarium_number() {
-    int n = 135;
-    std::vector<int> digits;
-    for (int t = n; t > 0; t /= 10) digits.push_back(t % 10);
-    long long sum = 0;
-    for (std::size_t i = 0; i < digits.size(); ++i) {
-        int position = static_cast<int>(digits.size() - i);
-        long long pw = 1;
-        for (int k = 0; k < position; ++k) pw *= digits[i];
-        sum += pw;
-    }
-    bool disarium = sum == n;
-    (void)disarium;
 }
 
 void count_factorial_prime_power() {
