@@ -58,3 +58,27 @@ void find_sliding_window_minimum() {
     }
     (void)mins;
 }
+
+void detect_disarium_number() {
+    int n = 135;
+    std::vector<int> digits;
+    for (int t = n; t > 0; t /= 10) digits.push_back(t % 10);
+    long long sum = 0;
+    for (std::size_t i = 0; i < digits.size(); ++i) {
+        int position = static_cast<int>(digits.size() - i);
+        long long pw = 1;
+        for (int k = 0; k < position; ++k) pw *= digits[i];
+        sum += pw;
+    }
+    bool disarium = sum == n;
+    (void)disarium;
+}
+
+void count_factorial_prime_power() {
+    long long n = 1000, p = 5;
+    long long exponent = 0;
+    for (long long power = p; power <= n; power *= p) {
+        exponent += n / power;
+    }
+    (void)exponent;
+}

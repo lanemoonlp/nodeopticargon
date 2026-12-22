@@ -11,9 +11,11 @@ int main() {
     count_paths_with_obstacles();
     count_lexer_tokens();
     find_sliding_window_minimum();
-    sable_quartz();
-    frost_bridge();
-    amber_marble();
-    brisk_ripple();
+    detect_disarium_number();
+    count_factorial_prime_power();
+        sable_quartz();
+        frost_bridge();
+        amber_marble();
+        brisk_ripple();
     return sable_orbit();
 }

@@ -1,5 +1,5 @@
-#ifndef CALM_SPRUCE_H
-#define CALM_SPRUCE_H
+#ifndef CALM_SPRUCE_OPS_H
+#define CALM_SPRUCE_OPS_H
 
 #include <string>
 #include <vector>
@@ -8,5 +8,7 @@ void compute_hofstadter_conway();
 void count_paths_with_obstacles();
 void count_lexer_tokens();
 void find_sliding_window_minimum();
+void detect_disarium_number();
+void count_factorial_prime_power();
 
 #endif
