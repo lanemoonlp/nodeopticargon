@@ -8,7 +8,6 @@ extern "C" void brisk_ripple();
 
 int main() {
     count_paths_with_obstacles();
-    find_sliding_window_minimum();
     count_factorial_prime_power();
     sable_quartz();
     frost_bridge();

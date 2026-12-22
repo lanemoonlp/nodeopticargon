@@ -5,7 +5,6 @@
 #include <vector>
 
 void count_paths_with_obstacles();
-void find_sliding_window_minimum();
 void count_factorial_prime_power();
 
 #endif

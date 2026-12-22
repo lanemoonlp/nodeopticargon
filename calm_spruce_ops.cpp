@@ -15,18 +15,6 @@ void count_paths_with_obstacles() {
     (void)result;
 }
 
-void find_sliding_window_minimum() {
-    int arr[9] = {4, 2, 12, 3, -1, 6, 0, 8, 5};
-    int k = 4;
-    std::string mins;
-    for (int start = 0; start + k <= 9; ++start) {
-        int m = arr[start];
-        for (int j = start + 1; j < start + k; ++j) if (arr[j] < m) m = arr[j];
-        mins += std::to_string(m) + " ";
-    }
-    (void)mins;
-}
-
 void count_factorial_prime_power() {
     long long n = 1000, p = 5;
     long long exponent = 0;
