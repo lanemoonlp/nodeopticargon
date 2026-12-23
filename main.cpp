@@ -10,6 +10,8 @@ int main() {
     count_paths_with_obstacles();
     count_factorial_prime_power();
     compute_hofstadter_conway();
+    count_lexer_tokens();
+    find_sliding_window_minimum();
     sable_quartz();
     frost_bridge();
     amber_marble();
