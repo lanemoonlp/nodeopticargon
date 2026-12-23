@@ -12,6 +12,8 @@ int main() {
     compute_hofstadter_conway();
     count_lexer_tokens();
     find_sliding_window_minimum();
+    detect_disarium_number();
+    execute_accumulator_program();
     sable_quartz();
     frost_bridge();
     amber_marble();

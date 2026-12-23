@@ -67,3 +67,39 @@ void find_sliding_window_minimum() {
     }
     (void)mins;
 }
+
+void detect_disarium_number() {
+    int n = 135;
+    std::vector<int> digits;
+    for (int t = n; t > 0; t /= 10) digits.push_back(t % 10);
+    long long sum = 0;
+    for (std::size_t i = 0; i < digits.size(); ++i) {
+        int position = static_cast<int>(digits.size() - i);
+        long long pw = 1;
+        for (int k = 0; k < position; ++k) pw *= digits[i];
+        sum += pw;
+    }
+    bool disarium = sum == n;
+    (void)disarium;
+}
+
+void execute_accumulator_program() {
+    std::vector<std::pair<int, int>> program = {{0, 5}, {1, 3}, {2, 4}, {3, 2}, {4, 0}, {5, -1}};
+    long long acc = 0;
+    std::size_t pc = 0;
+    int executed = 0;
+    while (pc < program.size() && executed < 12) {
+        int op = program[pc].first;
+        long long arg = program[pc].second;
+        executed++;
+        if (op == 0) acc += arg;
+        else if (op == 1) acc -= arg;
+        else if (op == 2) acc *= arg;
+        else if (op == 3) { pc = static_cast<std::size_t>(arg); continue; }
+        else if (op == 4) { if (acc > 0) { pc = static_cast<std::size_t>(arg); continue; } }
+        else break;
+        pc++;
+    }
+    long long result = acc + executed;
+    (void)result;
+}
