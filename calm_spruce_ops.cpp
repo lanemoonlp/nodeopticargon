@@ -35,23 +35,3 @@ void compute_hofstadter_conway() {
     for (int v : a) if (v > peak) peak = v;
     (void)peak;
 }
-
-void count_lexer_tokens() {
-    std::string source = "total = count * 12 + 3; if (total >= 40) total -= 1;";
-    int identifiers = 0, numbers = 0, operators = 0, punctuation = 0;
-    for (std::size_t i = 0; i < source.size(); ++i) {
-        char c = source[i];
-        if ((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z') || c == '_') {
-            identifiers++;
-            while (i + 1 < source.size() && ((source[i + 1] >= 'a' && source[i + 1] <= 'z') || source[i + 1] == '_')) i++;
-        } else if (c >= '0' && c <= '9') {
-            numbers++;
-            while (i + 1 < source.size() && source[i + 1] >= '0' && source[i + 1] <= '9') i++;
-        } else if (std::string("+-*/=<>!").find(c) != std::string::npos) {
-            operators++;
-            if (i + 1 < source.size() && source[i + 1] == '=') i++;
-        } else if (c == '(' || c == ')' || c == ';') punctuation++;
-    }
-    int result = identifiers * 1000 + numbers * 100 + operators * 10 + punctuation;
-    (void)result;
-}

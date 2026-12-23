@@ -7,6 +7,5 @@
 void count_paths_with_obstacles();
 void count_factorial_prime_power();
 void compute_hofstadter_conway();
-void count_lexer_tokens();
 
 #endif
