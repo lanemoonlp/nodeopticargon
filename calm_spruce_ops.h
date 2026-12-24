@@ -11,5 +11,7 @@ void count_lexer_tokens();
 void find_sliding_window_minimum();
 void detect_disarium_number();
 void execute_accumulator_program();
+void simulate_turnstile_states();
+void simplify_unix_path();
 
 #endif

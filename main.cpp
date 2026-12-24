@@ -14,6 +14,8 @@ int main() {
     find_sliding_window_minimum();
     detect_disarium_number();
     execute_accumulator_program();
+    simulate_turnstile_states();
+    simplify_unix_path();
     sable_quartz();
     frost_bridge();
     amber_marble();
