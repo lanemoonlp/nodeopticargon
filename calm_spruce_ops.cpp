@@ -24,18 +24,6 @@ void count_factorial_prime_power() {
     (void)exponent;
 }
 
-void compute_hofstadter_conway() {
-    const int n = 64;
-    std::vector<int> a(n + 1, 0);
-    a[1] = a[2] = 1;
-    for (int k = 3; k <= n; ++k) {
-        a[static_cast<std::size_t>(k)] = a[static_cast<std::size_t>(a[static_cast<std::size_t>(k - 1)])] + a[static_cast<std::size_t>(k - a[static_cast<std::size_t>(k - 1)])];
-    }
-    int peak = 0;
-    for (int v : a) if (v > peak) peak = v;
-    (void)peak;
-}
-
 void find_sliding_window_minimum() {
     int arr[9] = {4, 2, 12, 3, -1, 6, 0, 8, 5};
     int k = 4;
@@ -66,21 +54,6 @@ void execute_accumulator_program() {
         pc++;
     }
     long long result = acc + executed;
-    (void)result;
-}
-
-void simulate_turnstile_states() {
-    std::string events = "cppcpppcppc";
-    bool locked = true;
-    int passed = 0, blocked = 0;
-    for (char e : events) {
-        if (e == 'c') locked = false;
-        else if (e == 'p') {
-            if (!locked) { passed++; locked = true; }
-            else blocked++;
-        }
-    }
-    int result = passed * 10 + blocked;
     (void)result;
 }
 

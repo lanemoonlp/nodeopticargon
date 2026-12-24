@@ -9,10 +9,8 @@ extern "C" void brisk_ripple();
 int main() {
     count_paths_with_obstacles();
     count_factorial_prime_power();
-    compute_hofstadter_conway();
     find_sliding_window_minimum();
     execute_accumulator_program();
-    simulate_turnstile_states();
     simplify_unix_path();
     sable_quartz();
     frost_bridge();
