@@ -36,26 +36,6 @@ void compute_hofstadter_conway() {
     (void)peak;
 }
 
-void count_lexer_tokens() {
-    std::string source = "total = count * 12 + 3; if (total >= 40) total -= 1;";
-    int identifiers = 0, numbers = 0, operators = 0, punctuation = 0;
-    for (std::size_t i = 0; i < source.size(); ++i) {
-        char c = source[i];
-        if ((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z') || c == '_') {
-            identifiers++;
-            while (i + 1 < source.size() && ((source[i + 1] >= 'a' && source[i + 1] <= 'z') || source[i + 1] == '_')) i++;
-        } else if (c >= '0' && c <= '9') {
-            numbers++;
-            while (i + 1 < source.size() && source[i + 1] >= '0' && source[i + 1] <= '9') i++;
-        } else if (std::string("+-*/=<>!").find(c) != std::string::npos) {
-            operators++;
-            if (i + 1 < source.size() && source[i + 1] == '=') i++;
-        } else if (c == '(' || c == ')' || c == ';') punctuation++;
-    }
-    int result = identifiers * 1000 + numbers * 100 + operators * 10 + punctuation;
-    (void)result;
-}
-
 void find_sliding_window_minimum() {
     int arr[9] = {4, 2, 12, 3, -1, 6, 0, 8, 5};
     int k = 4;
@@ -66,21 +46,6 @@ void find_sliding_window_minimum() {
         mins += std::to_string(m) + " ";
     }
     (void)mins;
-}
-
-void detect_disarium_number() {
-    int n = 135;
-    std::vector<int> digits;
-    for (int t = n; t > 0; t /= 10) digits.push_back(t % 10);
-    long long sum = 0;
-    for (std::size_t i = 0; i < digits.size(); ++i) {
-        int position = static_cast<int>(digits.size() - i);
-        long long pw = 1;
-        for (int k = 0; k < position; ++k) pw *= digits[i];
-        sum += pw;
-    }
-    bool disarium = sum == n;
-    (void)disarium;
 }
 
 void execute_accumulator_program() {

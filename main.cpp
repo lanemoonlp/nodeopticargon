@@ -10,9 +10,7 @@ int main() {
     count_paths_with_obstacles();
     count_factorial_prime_power();
     compute_hofstadter_conway();
-    count_lexer_tokens();
     find_sliding_window_minimum();
-    detect_disarium_number();
     execute_accumulator_program();
     simulate_turnstile_states();
     simplify_unix_path();
