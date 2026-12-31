@@ -12,6 +12,8 @@ int main() {
     find_sliding_window_minimum();
     execute_accumulator_program();
     simplify_unix_path();
+    compute_hofstadter_conway();
+    count_lexer_tokens();
     sable_quartz();
     frost_bridge();
     amber_marble();
